@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — JCMontesHerrera</title>
+  <script>
+    try {
+      if (localStorage.getItem("palette") === "pilbara") {
+        document.documentElement.classList.add("pilbara");
+      }
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <button class="palette-toggle" type="button" data-palette-toggle aria-label="Switch to Pilbara day">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M15.2 3.4A8.6 8.6 0 1 0 20.6 15 7 7 0 0 1 15.2 3.4z"/>
+      </svg>
+    </button>
+    <a class="brand" href="index.html">JCMontesHerrera</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="writings.html">Writings</a>
+      <a href="photographs.html">Photographs</a>
+      <a href="shop.html">Shop</a>
+      <a href="science.html">Science</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <h1>Page not found</h1>
+      <p>That address is not on this site. <a href="index.html">Go home</a>.</p>
+    </header>
+  </main>
+
+  <footer class="site-footer">
+    <p>Juan C. Montes-Herrera, Hobart. <a href="palettes.html">Palettes</a>. <a href="https://github.com/jcmontesherrera/jcmontesherrera.github.io">Source</a></p>
+  </footer>
+  <script src="assets/palette.js"></script>
+</body>
+</html>

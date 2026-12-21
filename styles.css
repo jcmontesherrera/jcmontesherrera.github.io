@@ -1,0 +1,411 @@
+/* Two palettes, sampled from photographs.
+   pelagic: night default. Marlin and mackerel skin.
+   pilbara: day. Rock dust, spinifex, and ironstone reds. */
+
+:root {
+  --pelagic-silver: oklch(0.944 0.027 208);
+  --pelagic-flank: oklch(0.858 0.062 209);
+  --pelagic-cyan: oklch(0.756 0.087 216);
+  --pelagic-mackerel: oklch(0.589 0.079 219);
+  --pelagic-stripe: oklch(0.413 0.143 256);
+  --pelagic-night: oklch(0.225 0.043 241);
+
+  --pilbara-dust: oklch(0.916 0.029 74.3);
+  --pilbara-spinifex: oklch(0.570 0.059 85.8);
+  --pilbara-wattle: oklch(0.673 0.115 73);
+  --pilbara-lizard: oklch(0.692 0.125 44.7);
+  --pilbara-rust: oklch(0.644 0.159 45.6);
+  --pilbara-iron: oklch(0.526 0.138 36.8);
+  --pilbara-soil: oklch(0.496 0.126 37.4);
+  --pilbara-gorge: oklch(0.497 0.110 37.4);
+  --pilbara-deep-rust: oklch(0.397 0.098 35.5);
+  --pilbara-grass: oklch(0.502 0.040 123.9);
+  --pilbara-shadow: oklch(0.271 0.019 85);
+
+  --paper: var(--pelagic-night);
+  --ink: var(--pelagic-silver);
+  --mute: var(--pelagic-flank);
+  --line: oklch(0.38 0.04 220);
+  --accent: var(--pelagic-cyan);
+  --hover: var(--pelagic-silver);
+  --focus: var(--pelagic-cyan);
+
+  --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --body: "Literata", "Palatino Linotype", serif;
+
+  --measure: 38rem;
+  --wide: 72rem;
+  --gutter: clamp(1.1rem, 4vw, 2.4rem);
+
+  color-scheme: dark;
+}
+
+html.pilbara {
+  --paper: var(--pilbara-dust);
+  --ink: var(--pilbara-shadow);
+  --mute: oklch(0.45 0.03 70);
+  --line: oklch(0.84 0.03 74);
+  --accent: var(--pilbara-soil);
+  --hover: var(--pilbara-deep-rust);
+  --focus: var(--pilbara-soil);
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  font-optical-sizing: auto;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover { color: var(--hover); }
+
+.skip {
+  position: absolute;
+  left: var(--gutter);
+  top: -4rem;
+  background: var(--paper);
+  padding: 0.45rem 0.7rem;
+  z-index: 2;
+}
+
+.skip:focus { top: 0.6rem; }
+
+.site-header,
+main,
+.site-footer {
+  width: min(var(--wide), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem 1.2rem;
+  padding: 1.3rem 0 1rem;
+}
+
+.brand {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem 1.15rem;
+  margin-left: auto;
+  font-family: var(--display);
+  font-size: 0.98rem;
+}
+
+.nav a {
+  color: var(--mute);
+  text-decoration: none;
+}
+
+.nav a[aria-current="page"],
+.nav a:hover { color: var(--ink); }
+
+html.pilbara .site-header {
+  border-bottom: 2px solid var(--pilbara-rust);
+}
+
+html.pilbara .nav a[aria-current="page"] { color: var(--accent); }
+
+html.pilbara h2 { color: var(--accent); }
+
+html.pilbara .opening { border-bottom-color: var(--pilbara-rust); }
+
+.palette-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  padding: 0;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.palette-toggle svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.icon-moon { display: none; }
+
+html.pilbara .icon-sun { display: none; }
+
+html.pilbara .icon-moon { display: block; }
+
+.palette-toggle:hover { color: var(--accent); }
+
+main { padding: 0.4rem 0 4.5rem; }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 7vw, 5.4rem);
+  margin: 0 0 1rem;
+  max-width: 12ch;
+}
+
+.opening h1 { max-width: none; }
+
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  margin: 0 0 0.7rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin: 0 0 0.35rem;
+}
+
+p, ul, ol, blockquote { max-width: var(--measure); }
+
+.lede {
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  line-height: 1.45;
+  max-width: 28rem;
+  margin: 0 0 1.2rem;
+}
+
+.place {
+  color: var(--mute);
+  margin: 0;
+}
+
+.opening {
+  padding: 2.4rem 0 3.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.band {
+  padding: 2.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.band:last-of-type { border-bottom: 0; }
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(10rem, 16rem) minmax(0, 1fr);
+  gap: 1.2rem 3rem;
+  align-items: start;
+}
+
+.work-list,
+.plain-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: var(--wide);
+}
+
+.work-list li,
+.plain-list li {
+  padding: 1.05rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.work-list li:last-child,
+.plain-list li:last-child { border-bottom: 1px solid var(--line); }
+
+.work-list a,
+.plain-list a.title {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.work-list a:hover,
+.plain-list a.title:hover { color: var(--accent); }
+
+.meta {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--mute);
+  font-size: 1rem;
+}
+
+.doors {
+  display: grid;
+  gap: 0;
+  max-width: var(--wide);
+  padding: 0;
+  margin: 1.4rem 0 0;
+  list-style: none;
+}
+
+.doors a,
+.doors span.pending {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr);
+  gap: 0.4rem 1.5rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+  color: inherit;
+  text-decoration: none;
+}
+
+.doors li:last-child a,
+.doors li:last-child span.pending { border-bottom: 1px solid var(--line); }
+
+.doors strong {
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.doors a:hover strong { color: var(--accent); }
+
+.page-head { padding: 2rem 0 1.6rem; }
+
+.page-head h1 { max-width: 18ch; }
+
+.page-head p { color: var(--mute); }
+
+.record {
+  margin: 0 0 2.2rem;
+}
+
+.record h2 { margin-top: 0; }
+
+.cv-role {
+  margin: 0 0 0.4rem;
+}
+
+.cv-role strong {
+  font-family: var(--display);
+  font-weight: 600;
+}
+
+.contact-line a { margin-right: 1rem; }
+
+.swatches {
+  display: grid;
+  gap: 0.7rem;
+  max-width: var(--wide);
+  margin: 0 0 2.2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.swatches li {
+  display: grid;
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.chip {
+  display: block;
+  height: 2.8rem;
+  border: 1px solid var(--ink);
+}
+
+.swatches strong {
+  font-family: var(--display);
+  font-weight: 600;
+}
+
+.chip-pelagic-silver { background: var(--pelagic-silver); }
+.chip-pelagic-flank { background: var(--pelagic-flank); }
+.chip-pelagic-cyan { background: var(--pelagic-cyan); }
+.chip-pelagic-mackerel { background: var(--pelagic-mackerel); }
+.chip-pelagic-stripe { background: var(--pelagic-stripe); }
+.chip-pelagic-night { background: var(--pelagic-night); }
+.chip-pilbara-dust { background: var(--pilbara-dust); }
+.chip-pilbara-spinifex { background: var(--pilbara-spinifex); }
+.chip-pilbara-wattle { background: var(--pilbara-wattle); }
+.chip-pilbara-lizard { background: var(--pilbara-lizard); }
+.chip-pilbara-rust { background: var(--pilbara-rust); }
+.chip-pilbara-iron { background: var(--pilbara-iron); }
+.chip-pilbara-soil { background: var(--pilbara-soil); }
+.chip-pilbara-gorge { background: var(--pilbara-gorge); }
+.chip-pilbara-deep-rust { background: var(--pilbara-deep-rust); }
+.chip-pilbara-grass { background: var(--pilbara-grass); }
+.chip-pilbara-shadow { background: var(--pilbara-shadow); }
+
+.site-footer {
+  padding: 1.3rem 0 2.2rem;
+  border-top: 1px solid var(--line);
+  color: var(--mute);
+  font-size: 0.95rem;
+}
+
+.site-footer p { margin: 0; max-width: none; }
+
+.site-footer a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .nav {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+
+  .split,
+  .doors a,
+  .doors span.pending {
+    grid-template-columns: 1fr;
+  }
+
+  h1 { max-width: none; }
+
+  body { font-size: 1.05rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media print {
+  .site-header, .site-footer, .skip { display: none; }
+  body { background: white; color: black; }
+  a { color: inherit; }
+}

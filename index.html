@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan C. Montes-Herrera</title>
+  <meta name="description" content="Field remote sensing, writings, photographs, and open science from Hobart.">
+  <script>
+    try {
+      if (localStorage.getItem("palette") === "pilbara") {
+        document.documentElement.classList.add("pilbara");
+      }
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <button class="palette-toggle" type="button" data-palette-toggle aria-label="Switch to Pilbara day">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M15.2 3.4A8.6 8.6 0 1 0 20.6 15 7 7 0 0 1 15.2 3.4z"/>
+      </svg>
+    </button>
+    <a class="brand" href="index.html">JCMontesHerrera</a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="writings.html">Writings</a>
+      <a href="photographs.html">Photographs</a>
+      <a href="shop.html">Shop</a>
+      <a href="science.html">Science</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="opening">
+      <h1>Juan C.<br>Montes-Herrera</h1>
+      <p class="lede">I map living surfaces with cameras, spectra, and field notes.</p>
+      <p class="place">Marine biologist and remote sensing scientist. Hobart.</p>
+    </section>
+
+    <section class="band split" id="work">
+      <h2>Work</h2>
+      <div>
+        <p>I plan UAV campaigns with RGB, multispectral, and LiDAR sensors across Australian field sites. Underwater, I work with photogrammetry and hyperspectral imaging of seafloor communities, including Antarctic reefs and coralline algae.</p>
+        <p>The public pieces sit in four places: writings, photographs, prints, and science records.</p>
+      </div>
+    </section>
+
+    <section class="band" id="writings">
+      <div class="split">
+        <h2>Writings</h2>
+        <p>Field methods, metadata, and ecology. The essays live on Medium.</p>
+      </div>
+      <ul class="work-list">
+        <li>
+          <a href="https://medium.com/@JuanCarlosMH/when-your-drone-multispectral-data-defies-plant-physiology-solving-a-metadata-crisis-with-c7356f75df24">When Your Drone Multispectral Data Defies Plant Physiology</a>
+          <span class="meta">312,177 files, three firmware versions, and band metadata that no longer matched the light. November 2025.</span>
+        </li>
+        <li>
+          <a href="https://medium.com/@JuanCarlosMH/exiftool-for-drone-mapping-the-beginner-to-advanced-guide-you-actually-need-fb24d043fb3a">ExifTool for Drone Mapping</a>
+          <span class="meta">Inventory, rename, geotag. October 2025.</span>
+        </li>
+        <li>
+          <a href="https://medium.com/spatial-data-science/drone-ecosystem-mapping-what-i-wish-i-knew-before-starting-66544dd59ba7">Drone Ecosystem Mapping: What I Wish I Knew Before Starting</a>
+          <span class="meta">Validation, scale, and the smallest aircraft that can do the job. February 2025.</span>
+        </li>
+      </ul>
+      <p><a href="writings.html">All writings</a></p>
+    </section>
+
+    <section class="band split" id="photographs">
+      <h2>Photographs</h2>
+      <div>
+        <p>Field work, organisms, country, and crafted satellite images. The official gallery stays on Flickr, Instagram, and the shop, so each master file lives in one place.</p>
+        <p><a href="photographs.html">Open photographs</a></p>
+      </div>
+    </section>
+
+    <section class="band split" id="shop">
+      <h2>Shop</h2>
+      <div>
+        <p>Prints and digital products are sold through Shopify. Checkout stays there.</p>
+        <p><a href="shop.html">Open the shop</a></p>
+      </div>
+    </section>
+
+    <section class="band" id="science">
+      <div class="split">
+        <h2>Science</h2>
+        <p>Papers, protocols, code, and data. Open where the project allows.</p>
+      </div>
+      <ul class="plain-list">
+        <li>Cimoli et al. 2026. HIcyBot for nearshore Antarctic sea ice and benthos. <a href="https://www.jstor.org/stable/27484799">Oceanography</a></li>
+        <li>Montes-Herrera et al. 2024. Pigments in <em>Tethysphytum antarcticum</em> with hyperspectral imaging. <a href="https://doi.org/10.1111/jpy.13449">DOI</a></li>
+        <li>DroneScape RGB and 10-band multispectral collection. <a href="https://dx.doi.org/10.17504/protocols.io.rm7vzk2e5vx1/v1">protocols.io</a></li>
+      </ul>
+      <p><a href="science.html">All science records</a></p>
+    </section>
+
+    <section class="band split" id="field">
+      <h2>Field</h2>
+      <div>
+        <p>University of Tasmania. Multi-sensor UAV work across more than 1,000 field sites nationally, with products aligned to TERN specifications and GDA2020 positional accuracy. Earlier work is Antarctic seafloor mapping with IMAS.</p>
+      </div>
+    </section>
+
+    <section class="band split" id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p class="contact-line">
+          <a href="mailto:juancarlos.montesherrera@utas.edu.au">Email</a>
+          <a href="cv.html">CV</a>
+          <a href="https://github.com/jcmontesherrera">GitHub</a>
+          <a href="https://linkedin.com/in/jcmontesh">LinkedIn</a>
+          <a href="https://orcid.org/0000-0002-3471-965X">ORCID</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Juan C. Montes-Herrera, Hobart. <a href="palettes.html">Palettes</a>. <a href="https://github.com/jcmontesherrera/jcmontesherrera.github.io">Source</a></p>
+  </footer>
+  <script src="assets/palette.js"></script>
+</body>
+</html>
