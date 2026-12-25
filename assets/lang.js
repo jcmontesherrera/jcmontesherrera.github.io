@@ -32,8 +32,6 @@
     " with hyperspectral imaging. ": " con imagen hiperespectral. ",
     "DroneScape RGB and 10-band multispectral collection. ": "Colección DroneScape RGB y multiespectral de 10 bandas. ",
     "All science records": "Todos los registros científicos",
-    "Field": "Campo",
-    "University of Tasmania. Multi-sensor UAV work across more than 1,000 field sites nationally, with products aligned to TERN specifications and GDA2020 positional accuracy. Earlier work is Antarctic seafloor mapping with IMAS.": "Universidad de Tasmania. Trabajo UAV multisensor en más de 1,000 sitios de campo a escala nacional, con productos alineados a especificaciones TERN y exactitud posicional GDA2020. El trabajo anterior es cartografía del fondo marino antártico con IMAS.",
     "Contact": "Contacto",
     "Published essays live on Medium. This page is the index.": "Los ensayos publicados están en Medium. Esta página es el índice.",
     "All stories on Medium": "Todas las historias en Medium",
