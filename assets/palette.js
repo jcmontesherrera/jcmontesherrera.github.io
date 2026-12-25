@@ -6,7 +6,12 @@
   function apply(name) {
     const pilbara = name === "pilbara";
     root.classList.toggle("pilbara", pilbara);
-    button.setAttribute("aria-label", pilbara ? "Switch to Pelagic night" : "Switch to Pilbara day");
+    const spanish = document.documentElement.lang === "es";
+    if (spanish) {
+      button.setAttribute("aria-label", pilbara ? "Cambiar a noche Pelagic" : "Cambiar a día Pilbara");
+    } else {
+      button.setAttribute("aria-label", pilbara ? "Switch to Pelagic night" : "Switch to Pilbara day");
+    }
     try {
       localStorage.setItem("palette", pilbara ? "pilbara" : "pelagic");
     } catch (e) {}

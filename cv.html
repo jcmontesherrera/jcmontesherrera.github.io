@@ -10,6 +10,9 @@
       if (localStorage.getItem("palette") === "pilbara") {
         document.documentElement.classList.add("pilbara");
       }
+      if (localStorage.getItem("lang") === "es") {
+        document.documentElement.lang = "es";
+      }
     } catch (e) {}
   </script>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -29,6 +32,13 @@
       <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
         <path d="M15.2 3.4A8.6 8.6 0 1 0 20.6 15 7 7 0 0 1 15.2 3.4z"/>
       </svg>
+    </button>
+    <button class="lang-toggle" type="button" data-lang-toggle aria-label="Cambiar a español">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+        <circle cx="12" cy="12" r="8.2"/>
+        <path d="M3.8 12h16.4M12 3.8c2.4 2.6 3.6 5.4 3.6 8.2s-1.2 5.6-3.6 8.2c-2.4-2.6-3.6-5.4-3.6-8.2s1.2-5.6 3.6-8.2z"/>
+      </svg>
+      <span data-lang-label>ES</span>
     </button>
     <a class="brand" href="index.html">JCMontesHerrera</a>
     <nav class="nav" aria-label="Site">
@@ -93,6 +103,7 @@
   <footer class="site-footer">
     <p>Juan C. Montes-Herrera, Hobart. <a href="palettes.html">Palettes</a>. <a href="https://github.com/jcmontesherrera/jcmontesherrera.github.io">Source</a></p>
   </footer>
+  <script src="assets/lang.js"></script>
   <script src="assets/palette.js"></script>
 </body>
 </html>

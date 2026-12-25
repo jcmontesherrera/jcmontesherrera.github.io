@@ -164,6 +164,27 @@ html.pilbara .icon-moon { display: block; }
 
 .palette-toggle:hover { color: var(--accent); }
 
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0;
+  color: var(--mute);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
+.lang-toggle svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.lang-toggle:hover { color: var(--ink); }
+
 main { padding: 0.4rem 0 4.5rem; }
 
 h1, h2, h3 {
