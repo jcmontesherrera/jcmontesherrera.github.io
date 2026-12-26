@@ -67,8 +67,6 @@ body {
   font-optical-sizing: auto;
 }
 
-img { max-width: 100%; height: auto; display: block; }
-
 a {
   color: var(--accent);
   text-underline-offset: 0.18em;
@@ -187,7 +185,7 @@ html.pilbara .icon-moon { display: block; }
 
 main { padding: 0.4rem 0 4.5rem; }
 
-h1, h2, h3 {
+h1, h2 {
   font-family: var(--display);
   font-weight: 600;
   letter-spacing: -0.035em;
@@ -205,11 +203,6 @@ h1 {
 h2 {
   font-size: clamp(1.7rem, 3vw, 2.35rem);
   margin: 0 0 0.7rem;
-}
-
-h3 {
-  font-size: 1.25rem;
-  margin: 0 0 0.35rem;
 }
 
 p, ul, ol, blockquote { max-width: var(--measure); }
@@ -262,8 +255,7 @@ p, ul, ol, blockquote { max-width: var(--measure); }
 .work-list li:last-child,
 .plain-list li:last-child { border-bottom: 1px solid var(--line); }
 
-.work-list a,
-.plain-list a.title {
+.work-list a {
   font-family: var(--display);
   font-weight: 600;
   font-size: 1.2rem;
@@ -272,8 +264,7 @@ p, ul, ol, blockquote { max-width: var(--measure); }
   text-decoration: none;
 }
 
-.work-list a:hover,
-.plain-list a.title:hover { color: var(--accent); }
+.work-list a:hover { color: var(--accent); }
 
 .meta {
   display: block;
@@ -291,8 +282,7 @@ p, ul, ol, blockquote { max-width: var(--measure); }
   list-style: none;
 }
 
-.doors a,
-.doors span.pending {
+.doors a {
   display: grid;
   grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr);
   gap: 0.4rem 1.5rem;
@@ -302,8 +292,7 @@ p, ul, ol, blockquote { max-width: var(--measure); }
   text-decoration: none;
 }
 
-.doors li:last-child a,
-.doors li:last-child span.pending { border-bottom: 1px solid var(--line); }
+.doors li:last-child a { border-bottom: 1px solid var(--line); }
 
 .doors strong {
   font-family: var(--display);
@@ -411,8 +400,7 @@ p, ul, ol, blockquote { max-width: var(--measure); }
   }
 
   .split,
-  .doors a,
-  .doors span.pending {
+  .doors a {
     grid-template-columns: 1fr;
   }
 
